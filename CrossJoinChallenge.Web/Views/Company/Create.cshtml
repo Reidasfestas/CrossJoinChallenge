@@ -1,0 +1,26 @@
+@model CrossJoinChallenge.Web.Models.Company
+
+<h2>Create Company</h2>
+
+<form asp-action="Create">
+
+    <div>
+        <label>Country</label>
+        <input asp-for="Country" />
+    </div>
+
+    <div>
+        <label>NIF</label>
+        <input asp-for="NIF" />
+    </div>
+
+    <div>
+        <label>Address</label>
+        <input asp-for="Address" />
+    </div>
+
+    <button type="submit">Create</button>
+
+</form>
+
+<a href="/Company">Back</a>

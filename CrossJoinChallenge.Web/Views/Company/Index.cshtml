@@ -1,0 +1,25 @@
+@model List<CrossJoinChallenge.Web.Models.Company>
+
+<h2>Companies</h2>
+
+<a href="/Company/Create">Create Company</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Country</th>
+        <th>NIF</th>
+        <th>Address</th>
+    </tr>
+
+@foreach (var c in Model)
+{
+    <tr>
+        <td>@c.CompanyID</td>
+        <td>@c.Country</td>
+        <td>@c.NIF</td>
+        <td>@c.Address</td>
+    </tr>
+}
+
+</table>
